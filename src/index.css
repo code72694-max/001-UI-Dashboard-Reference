@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: light;
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #dcdcdb;
+    color: #1e2124;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #dcdcdb;
+    overflow-x: hidden;
+  }
+}
+
+/* Clean & minimal custom scrollbar */
+.minimal-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(30, 33, 36, 0.16) transparent;
+}
+
+.minimal-scrollbar::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.minimal-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.minimal-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(30, 33, 36, 0.16);
+  border-radius: 9999px;
+}
+
+.minimal-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(30, 33, 36, 0.3);
+}
+
+.minimal-scrollbar::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Frosted glass card surfaces — ultra-clean minimalist edges */
+.glass-card-light {
+  background: linear-gradient(
+    145deg,
+    rgba(241, 242, 240, 0.72) 0%,
+    rgba(232, 234, 232, 0.62) 55%,
+    rgba(226, 228, 226, 0.68) 100%
+  );
+  backdrop-filter: blur(20px) saturate(1.06);
+  -webkit-backdrop-filter: blur(20px) saturate(1.06);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 4px 20px -8px rgba(24, 30, 36, 0.045);
+}
+
+.glass-card-gold {
+  background:
+    radial-gradient(
+      circle at 92% 10%,
+      rgba(247, 217, 72, 0.94) 0%,
+      rgba(242, 215, 86, 0.85) 32%,
+      rgba(232, 220, 146, 0.58) 62%,
+      rgba(222, 224, 219, 0.68) 100%
+    ),
+    linear-gradient(145deg, rgba(244, 236, 185, 0.68) 0%, rgba(226, 228, 223, 0.68) 100%);
+  backdrop-filter: blur(20px) saturate(1.1);
+  -webkit-backdrop-filter: blur(20px) saturate(1.1);
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  box-shadow: 0 4px 20px -8px rgba(24, 30, 36, 0.045);
+}
+
+.glass-card-blue {
+  background: linear-gradient(
+    180deg,
+    #5387b0 0%,
+    #6396bf 38%,
+    #81add0 74%,
+    #a1c3db 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 6px 24px -10px rgba(32, 62, 92, 0.12);
+}
+
+/* Bottom container: top gradient slightly transparent frosted glass, clean minimalist border */
+.glass-card-bottom-fixed {
+  background:
+    radial-gradient(
+      ellipse 34% 75% at 14% 0%,
+      rgba(146, 170, 186, 0.32) 0%,
+      rgba(195, 209, 218, 0.16) 45%,
+      rgba(234, 236, 235, 0) 80%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(235, 237, 236, 0.44) 0%,
+      rgba(236, 238, 237, 0.74) 36%,
+      rgba(235, 237, 236, 0.9) 72%,
+      rgba(233, 235, 234, 0.94) 100%
+    );
+  backdrop-filter: blur(22px) saturate(1.06);
+  -webkit-backdrop-filter: blur(22px) saturate(1.06);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 4px 20px -8px rgba(24, 30, 36, 0.045);
+}
+
+.glass-card-bottom {
+  background: linear-gradient(
+    112deg,
+    rgba(226, 231, 234, 0.68) 0%,
+    rgba(238, 240, 239, 0.72) 45%,
+    rgba(231, 233, 232, 0.68) 100%
+  );
+  backdrop-filter: blur(20px) saturate(1.06);
+  -webkit-backdrop-filter: blur(20px) saturate(1.06);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 4px 20px -8px rgba(24, 30, 36, 0.045);
+}
+
+/* Seamless sky fade for building photo */
+.building-sky-mask {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.55) 16%, rgba(0, 0, 0, 1) 34%);
+  mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.55) 16%, rgba(0, 0, 0, 1) 34%);
+}
+
+/* Segmented ruler bar pattern for Commercial Spaces */
+.segmented-ticks-bg {
+  background-image: repeating-linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.16) 0px,
+    rgba(0, 0, 0, 0.16) 1px,
+    transparent 1px,
+    transparent 5px
+  );
+}

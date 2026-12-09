@@ -1,0 +1,6 @@
+{
+  "name": "Property Performance Dashboard",
+  "description": "Real estate portfolio analytics and property performance dashboard with glassmorphic cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
